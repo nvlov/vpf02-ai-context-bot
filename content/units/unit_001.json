@@ -1,0 +1,100 @@
+{
+  "unit_id": 1,
+  "title": "Present continuous (I am doing)",
+  "section": "Present and past",
+  "explanation_en": "Use the present continuous for an action in progress now, a temporary situation around now, or a change that is developing. Build it with am, is or are plus the -ing form. The action is viewed as unfinished.",
+  "explanation_ru": "Present Continuous обозначает действие, которое происходит сейчас, временную ситуацию вокруг настоящего момента или развивающееся изменение. Форма строится как am, is или are плюс глагол с окончанием -ing. Действие рассматривается как незавершённое.",
+  "examples": [
+    {
+      "en": "I am waiting for the train right now.",
+      "ru": "Я сейчас жду поезд."
+    },
+    {
+      "en": "Mia is working from home this month.",
+      "ru": "В этом месяце Миа временно работает из дома."
+    },
+    {
+      "en": "The evenings are getting warmer.",
+      "ru": "Вечера становятся теплее."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "1-01",
+      "type": "choice",
+      "prompt_en": "Look at Leo. He ___ a red umbrella.",
+      "prompt_ru": "Посмотрите на Лео. Он сейчас ___ красный зонт.",
+      "choices": [
+        "is carrying",
+        "carries",
+        "carry"
+      ],
+      "accepted_answers": [
+        "is carrying"
+      ],
+      "hint_en": "The action is happening now.",
+      "hint_ru": "Действие происходит сейчас.",
+      "rule_en": "Use is + verb-ing for a singular subject and an action in progress.",
+      "rule_ru": "Для подлежащего в единственном числе и действия сейчас используйте is + глагол-ing."
+    },
+    {
+      "id": "1-02",
+      "type": "fill_gap",
+      "prompt_en": "Complete: This month I ___ (take) an evening course.",
+      "prompt_ru": "Заполните пропуск: В этом месяце я ___ вечерний курс.",
+      "choices": [],
+      "accepted_answers": [
+        "am taking",
+        "I'm taking"
+      ],
+      "hint_en": "This is a temporary situation around now.",
+      "hint_ru": "Это временная ситуация в текущий период.",
+      "rule_en": "Use am taking for a temporary activity with I.",
+      "rule_ru": "С I для временного действия используйте am taking."
+    },
+    {
+      "id": "1-03",
+      "type": "choice",
+      "prompt_en": "Listen! Someone ___ the piano upstairs.",
+      "prompt_ru": "Послушайте! Кто-то сейчас ___ на пианино этажом выше.",
+      "choices": [
+        "plays",
+        "is playing",
+        "played"
+      ],
+      "accepted_answers": [
+        "is playing"
+      ],
+      "hint_en": "Listen! points to an action in progress.",
+      "hint_ru": "Listen! указывает на действие в данный момент.",
+      "rule_en": "Use the present continuous for something happening at the moment of speaking.",
+      "rule_ru": "Для действия в момент речи используется Present Continuous."
+    },
+    {
+      "id": "1-04",
+      "type": "fill_gap",
+      "prompt_en": "Complete: Why ___ (you / smile)?",
+      "prompt_ru": "Заполните пропуск: Почему вы сейчас улыбаетесь?",
+      "choices": [],
+      "accepted_answers": [
+        "are you smiling"
+      ],
+      "hint_en": "Put are before the subject in a question.",
+      "hint_ru": "В вопросе поставьте are перед подлежащим.",
+      "rule_en": "Question order: are + subject + verb-ing.",
+      "rule_ru": "Порядок слов в вопросе: are + подлежащее + глагол-ing."
+    },
+    {
+      "id": "1-05",
+      "type": "open",
+      "prompt_en": "Write one sentence about something happening around you now.",
+      "prompt_ru": "Напишите одно предложение о том, что происходит вокруг вас сейчас.",
+      "choices": [],
+      "accepted_answers": [],
+      "hint_en": "Start with I am, someone is, or people are.",
+      "hint_ru": "Начните с I am, someone is или people are.",
+      "rule_en": "Use am/is/are + verb-ing for an unfinished action in progress.",
+      "rule_ru": "Используйте am/is/are + глагол-ing для незавершённого действия сейчас."
+    }
+  ]
+}

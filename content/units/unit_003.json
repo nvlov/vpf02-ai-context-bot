@@ -1,0 +1,100 @@
+{
+  "unit_id": 3,
+  "title": "Present continuous and present simple 1 (I am doing and I do)",
+  "section": "Present and past",
+  "explanation_en": "Choose the present continuous for an unfinished action happening now or a temporary situation. Choose the present simple for routines, repeated events and facts. Time expressions and the intended meaning help you decide.",
+  "explanation_ru": "Выбирайте Present Continuous для незавершённого действия сейчас или временной ситуации. Present Simple нужен для привычек, повторяющихся событий и фактов. Определить форму помогают обстоятельства времени и смысл.",
+  "examples": [
+    {
+      "en": "I usually cycle to work, but today I am taking the bus.",
+      "ru": "Обычно я езжу на работу на велосипеде, но сегодня еду на автобусе."
+    },
+    {
+      "en": "The library closes at six, and people are leaving now.",
+      "ru": "Библиотека закрывается в шесть, и сейчас люди уходят."
+    },
+    {
+      "en": "We live in Kazan, but we are staying in Sochi this week.",
+      "ru": "Мы живём в Казани, но на этой неделе временно остановились в Сочи."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "3-01",
+      "type": "choice",
+      "prompt_en": "I usually ___ coffee, but today I ___ tea.",
+      "prompt_ru": "Обычно я пью кофе, но сегодня пью чай.",
+      "choices": [
+        "drink / am having",
+        "am drinking / have",
+        "drink / have"
+      ],
+      "accepted_answers": [
+        "drink / am having"
+      ],
+      "hint_en": "Contrast a routine with a temporary choice today.",
+      "hint_ru": "Сопоставьте привычку и временный выбор сегодня.",
+      "rule_en": "Use present simple for the routine and present continuous for the temporary action today.",
+      "rule_ru": "Для привычки используйте Present Simple, а для временного действия сегодня — Present Continuous."
+    },
+    {
+      "id": "3-02",
+      "type": "fill_gap",
+      "prompt_en": "Complete: Be quiet. The baby ___ (sleep).",
+      "prompt_ru": "Заполните пропуск: Тише. Ребёнок сейчас спит.",
+      "choices": [],
+      "accepted_answers": [
+        "is sleeping"
+      ],
+      "hint_en": "The action is happening now.",
+      "hint_ru": "Действие происходит сейчас.",
+      "rule_en": "Use is + verb-ing for an action in progress now.",
+      "rule_ru": "Для действия сейчас используйте is + глагол-ing."
+    },
+    {
+      "id": "3-03",
+      "type": "choice",
+      "prompt_en": "The museum ___ at ten every morning.",
+      "prompt_ru": "Музей открывается в десять каждое утро.",
+      "choices": [
+        "is opening",
+        "opens",
+        "open"
+      ],
+      "accepted_answers": [
+        "opens"
+      ],
+      "hint_en": "This is a regular timetable.",
+      "hint_ru": "Это регулярное расписание.",
+      "rule_en": "Use present simple for timetables and repeated facts.",
+      "rule_ru": "Для расписаний и повторяющихся фактов используйте Present Simple."
+    },
+    {
+      "id": "3-04",
+      "type": "fill_gap",
+      "prompt_en": "Complete: We normally live in Moscow, but this month we ___ (stay) with friends.",
+      "prompt_ru": "Заполните пропуск: Обычно мы живём в Москве, но в этом месяце временно остановились у друзей.",
+      "choices": [],
+      "accepted_answers": [
+        "are staying",
+        "we're staying"
+      ],
+      "hint_en": "This month describes a temporary situation.",
+      "hint_ru": "This month обозначает временную ситуацию.",
+      "rule_en": "Use are staying for a temporary situation around now.",
+      "rule_ru": "Для временной ситуации в текущий период используйте are staying."
+    },
+    {
+      "id": "3-05",
+      "type": "open",
+      "prompt_en": "Write two connected clauses: one about your usual routine and one about what is different today.",
+      "prompt_ru": "Напишите две связанные части: одну о вашей обычной привычке и одну о том, что сегодня происходит иначе.",
+      "choices": [],
+      "accepted_answers": [],
+      "hint_en": "Try: I usually ..., but today I am ...",
+      "hint_ru": "Попробуйте структуру: I usually ..., but today I am ...",
+      "rule_en": "Contrast present simple for the routine with present continuous for today's temporary action.",
+      "rule_ru": "Сопоставьте Present Simple для привычки и Present Continuous для временного действия сегодня."
+    }
+  ]
+}

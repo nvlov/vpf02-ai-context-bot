@@ -1,0 +1,100 @@
+{
+  "unit_id": 2,
+  "title": "Present simple (I do)",
+  "section": "Present and past",
+  "explanation_en": "Use the present simple for routines, repeated events, permanent situations and general facts. Add -s or -es with he, she and it. Form questions and negatives with do or does.",
+  "explanation_ru": "Present Simple используется для привычек, повторяющихся событий, постоянных ситуаций и общих фактов. С he, she и it к смысловому глаголу добавляется -s или -es. В вопросах и отрицаниях используются do или does.",
+  "examples": [
+    {
+      "en": "I read the news every morning.",
+      "ru": "Я читаю новости каждое утро."
+    },
+    {
+      "en": "Noah teaches chemistry at a college.",
+      "ru": "Ноа преподаёт химию в колледже."
+    },
+    {
+      "en": "This bus does not stop near the museum.",
+      "ru": "Этот автобус не останавливается возле музея."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "2-01",
+      "type": "choice",
+      "prompt_en": "My sister ___ in a small design studio.",
+      "prompt_ru": "Моя сестра работает в небольшой дизайн-студии.",
+      "choices": [
+        "work",
+        "works",
+        "is work"
+      ],
+      "accepted_answers": [
+        "works"
+      ],
+      "hint_en": "The subject is she.",
+      "hint_ru": "Подлежащее соответствует she.",
+      "rule_en": "Add -s to the verb with he, she or it in affirmative present simple sentences.",
+      "rule_ru": "В утвердительном Present Simple с he, she или it добавляйте к глаголу -s."
+    },
+    {
+      "id": "2-02",
+      "type": "fill_gap",
+      "prompt_en": "Complete: Every winter the lake ___ (freeze).",
+      "prompt_ru": "Заполните пропуск: Каждую зиму озеро замерзает.",
+      "choices": [],
+      "accepted_answers": [
+        "freezes"
+      ],
+      "hint_en": "This happens repeatedly, and the subject is it.",
+      "hint_ru": "Это повторяется, а подлежащее соответствует it.",
+      "rule_en": "Use the present simple and add -s or -es with it.",
+      "rule_ru": "Используйте Present Simple и окончание -s или -es с it."
+    },
+    {
+      "id": "2-03",
+      "type": "choice",
+      "prompt_en": "___ your parents live nearby?",
+      "prompt_ru": "Ваши родители живут поблизости?",
+      "choices": [
+        "Do",
+        "Does",
+        "Are"
+      ],
+      "accepted_answers": [
+        "Do"
+      ],
+      "hint_en": "Parents is plural.",
+      "hint_ru": "Parents — множественное число.",
+      "rule_en": "Use do to form a present simple question with a plural subject.",
+      "rule_ru": "Для вопроса в Present Simple с подлежащим во множественном числе используйте do."
+    },
+    {
+      "id": "2-04",
+      "type": "fill_gap",
+      "prompt_en": "Complete: My neighbour ___ (not / watch) television.",
+      "prompt_ru": "Заполните пропуск: Мой сосед не смотрит телевизор.",
+      "choices": [],
+      "accepted_answers": [
+        "doesn't watch",
+        "does not watch"
+      ],
+      "hint_en": "Use does not plus the base form.",
+      "hint_ru": "Используйте does not и начальную форму глагола.",
+      "rule_en": "After doesn't or does not, use the base form without -s.",
+      "rule_ru": "После doesn't или does not используется начальная форма глагола без -s."
+    },
+    {
+      "id": "2-05",
+      "type": "open",
+      "prompt_en": "Write one sentence about a routine you follow every week.",
+      "prompt_ru": "Напишите одно предложение о привычном действии, которое вы выполняете каждую неделю.",
+      "choices": [],
+      "accepted_answers": [],
+      "hint_en": "Use an expression such as every week, usually or often.",
+      "hint_ru": "Используйте выражение every week, usually или often.",
+      "rule_en": "Use the present simple for a repeated routine.",
+      "rule_ru": "Для повторяющейся привычки используйте Present Simple."
+    }
+  ]
+}
