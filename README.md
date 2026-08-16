@@ -35,12 +35,13 @@ Unit 1-3 содержат статический проверенный конт
 Требуется Python 3.10-3.14.
 
 ```powershell
-cd C:\Users\nlovt\zerocoder_projects\01_learning\vibe-coder\vpf02-ai-context-bot
-& 'C:\Users\nlovt\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' -m venv .venv
+git clone https://github.com/nvlov/vpf02-ai-context-bot.git
+cd vpf02-ai-context-bot
+python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-В текущей папке окружение `.venv` и зависимости уже подготовлены; эти команды нужны только для пересоздания окружения.
+После установки зависимостей создайте локальный `.env` по образцу из `secrets/.env.example`.
 
 ## Секреты
 
